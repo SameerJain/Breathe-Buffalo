@@ -1,4 +1,4 @@
-Google API key: AIzaSyCWz4WRu4JI39T9MjT8xvJISAeFAvp-k3U
+Google API key: (removed, the map no longer needs one)
 
  By wrapping them in curly braces, we can include their values in the JSX code and have them rendered as part of the map component
 
